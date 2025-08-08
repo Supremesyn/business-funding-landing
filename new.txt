@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fast Business Funding – Apply Now</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#333; }
+    header { background:#0b0b0b; color:white; padding:40px 20px; text-align:center; }
+    header h1 { font-size:2.5em; margin:0; }
+    header p { font-size:1.2em; margin-top:10px; }
+    .btn { background:#7b2ff7; color:white; padding:15px 25px; display:inline-block; text-decoration:none; border-radius:6px; margin-top:20px; font-weight:bold; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; background:white; margin-top:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    h2 { color:#7b2ff7; }
+    ul { list-style: none; padding:0; }
+    ul li::before { content:"✔"; color:#7b2ff7; margin-right:10px; }
+    .testimonial { font-style:italic; background:#f0f0f0; padding:15px; margin:15px 0; border-radius:6px; }
+    footer { text-align:center; font-size:0.9em; color:#888; padding:20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Get Fast, Flexible Business Funding</h1>
+  <p>Funding decisions in <strong>24 hours or less</strong>. No hidden fees. No endless paperwork.</p>
+  <a href="#apply" class="btn">Get My Free Funding Quote</a>
+</header>
+
+<section>
+  <h2>Tired of Waiting Weeks for a Bank to Say ‘No’?</h2>
+  <p>Banks move slow. Paperwork piles up. They judge your business by your credit score, not your potential.  
+     You need capital <strong>now</strong> to grow, stock up, cover expenses, or grab an opportunity before it’s gone.</p>
+</section>
+
+<section>
+  <h2>Business Funding Made Simple</h2>
+  <ol>
+    <li><strong>Apply in 2 Minutes</strong> – Simple, no-obligation form.</li>
+    <li><strong>Get Approved in Hours</strong> – We review your business health, not just your credit.</li>
+    <li><strong>Receive Funds Next Day</strong> – Cash hits your account fast.</li>
+  </ol>
+  <a id="apply" href="#" class="btn">Check My Funding Options</a>
+</section>
+
+<section>
+  <h2>Why Business Owners Choose Us</h2>
+  <ul>
+    <li>Approvals up to <strong>$500,000</strong></li>
+    <li>Funding in <strong>24 hours or less</strong></li>
+    <li>Works with <strong>all credit types</strong></li>
+    <li><strong>No collateral</strong> required</li>
+    <li><strong>Renewal discounts</strong> for repeat clients</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Our Clients Say It Best</h2>
+  <div class="testimonial">“Got approved in 3 hours, funds in my account the next morning. Total lifesaver.” – Mark T., Restaurant Owner</div>
+  <div class="testimonial">“No bank would help me, but they came through fast. Highly recommend.” – Lisa R., Retail Store Owner</div>
+</section>
+
+<section>
+  <h2>Opportunities Won’t Wait – Neither Should You</h2>
+  <p>Every day you delay is a missed chance to grow. Lock in your funding today so you can take action tomorrow.</p>
+  <a href="#apply" class="btn">Start My Application Now</a>
+</section>
+
+<footer>
+  © 2025 Your Company Name – All Rights Reserved | Privacy Policy | Terms  
+  <br>We respect your privacy and will never sell your information.
+</footer>
+
+</body>
+</html>
